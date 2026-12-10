@@ -13,7 +13,7 @@ This is the **admin panel for [Ostiary](https://github.com/fromScratchStudioGr/o
 
 ## What you can do with it
 
-- Add provider keys for OpenAI, Anthropic, Google Gemini and DeepSeek, and switch them off or delete them.
+- Add provider keys for OpenAI, Anthropic, Google Gemini, DeepSeek and Groq, and switch them off or delete them.
 - Re-encrypt all provider keys after you rotate the encryption key in OpenBao or Google Cloud KMS.
 - Manage consumers: the applications, teams or people that use Ostiary.
 - Give a consumer access to a provider key, with a spending limit in US dollars, or no limit at all.

@@ -8,6 +8,8 @@ const providerClasses: Record<Provider, string> = {
     "bg-blue-100 text-blue-700 dark:bg-blue-900/40 dark:text-blue-400",
   gemini:
     "bg-purple-100 text-purple-700 dark:bg-purple-900/40 dark:text-purple-400",
+  groq:
+    "bg-rose-100 text-rose-700 dark:bg-rose-900/40 dark:text-rose-400",
 };
 
 export function ProviderBadge({ provider }: { provider: Provider }) {
