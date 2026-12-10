@@ -128,7 +128,7 @@ export default function ProvidersPage() {
             Provider Keys
           </h1>
           <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
-            Manage the Anthropic, OpenAI, DeepSeek, and Gemini API key pool, and see
+            Manage the Anthropic, OpenAI, Groq, DeepSeek, and Gemini API key pool, and see
             which consumers have been granted access to each key.
           </p>
         </div>
@@ -148,7 +148,7 @@ export default function ProvidersPage() {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-5">
         {PROVIDERS.map((provider) => {
           const count = providerKeys.filter(
             (key) => key.provider === provider

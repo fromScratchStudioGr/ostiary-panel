@@ -1,4 +1,4 @@
-export type Provider = "anthropic" | "openai" | "deepseek" | "gemini";
+export type Provider = "anthropic" | "openai" | "deepseek" | "gemini" | "groq";
 
 // The backend's Status column has no check constraint - "active" is just the
 // conventional default, not a closed enum - so this stays a plain string.
@@ -131,11 +131,12 @@ export type IssuedGatewayApiKey = {
   expiresAt: string;
 };
 
-export const PROVIDERS: Provider[] = ["anthropic", "openai", "deepseek", "gemini"];
+export const PROVIDERS: Provider[] = ["anthropic", "openai", "deepseek", "gemini", "groq"];
 
 export const PROVIDER_LABELS: Record<Provider, string> = {
   anthropic: "Anthropic",
   openai: "OpenAI",
   deepseek: "DeepSeek",
   gemini: "Gemini",
+  groq: "Groq",
 };
